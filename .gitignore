@@ -1,1 +1,10 @@
 .venv
+ssd_mobilenet_v2_fpnlite_320x320_coco17_tpu-8.tar
+__pycache__/download_model.cpython-312.pyc
+ssd_mobilenet_v2_fpnlite_320x320/pipeline.config
+ssd_mobilenet_v2_fpnlite_320x320/checkpoint/checkpoint
+ssd_mobilenet_v2_fpnlite_320x320/checkpoint/ckpt-0.data-00000-of-00001
+ssd_mobilenet_v2_fpnlite_320x320/checkpoint/ckpt-0.index
+ssd_mobilenet_v2_fpnlite_320x320/saved_model/saved_model.pb
+ssd_mobilenet_v2_fpnlite_320x320/saved_model/variables/variables.data-00000-of-00001
+ssd_mobilenet_v2_fpnlite_320x320/saved_model/variables/variables.index
